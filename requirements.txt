@@ -1,0 +1,11 @@
+# analysis (ana/)
+numpy
+scipy
+pandas
+matplotlib
+# schematics (report/schem.py)
+schemdraw
+# acquisition only (meas/)
+pyvisa
+pyvisa-py
+pyusb

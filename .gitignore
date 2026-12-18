@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+ana/out/
+ext_fr/*.csv
+.DS_Store
